@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: sum3
+# List-1: sum3
 # Problem Description: Given an array of ints length 3, return the sum of all
 # the elements.
 # Mistakes: Used nums[num] inside "for num in nums", treating the value as if it

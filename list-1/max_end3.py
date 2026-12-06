@@ -1,18 +1,13 @@
-# Warmup-2: Exercise 1: max_end3
-# Problem: Given an array of ints length 3, return a new array with the
-# elements reversed.
+# List-1: max_end3
+# Problem: Given an array of ints length 3, figure out which is larger, the
+#          first or last element, and set all the other elements to be that
+#          value.
 
-# Mistakes: Tried nums[-1] + nums[1] + nums[0]. Each of these is a single
-#           number, not a list, so + did addition (sum of the numbers)
-#           instead of building a new list.
-# Improvements: To concatenate into a list, every piece being added with +
-#               must itself be a list. Single-item slices like nums[-1:]
-#               keep the type as a list, where nums[-1] does not.
-#               The general solution is nums[::-1], which uses a step of
-#               -1 to reverse a list of any length.
-# Use Cases: Reversing a sequence, like displaying a chat history newest-
-#            first, or reversing a stack of recent actions for an undo
-#            feature.
+# Mistakes:
+# Improvements: max() picks the larger value without an if/else, and [x] * 3
+#               builds a list of three copies in one step.
+# Use Cases: Filling a fixed-size row with one value, like setting every slot
+#            in a 3-day forecast to the higher of two boundary readings.
 
 def max_end3(nums):
     return [max(nums[0], nums[-1])] * 3

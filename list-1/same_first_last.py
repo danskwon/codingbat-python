@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: same_first_last
+# List-1: same_first_last
 # Problem Description: Given an array of ints, return True if the array is
 # length 1 or more, and the first element and the last element are equal.
 # Mistakes: None. The solution is correct.

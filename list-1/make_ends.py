@@ -1,11 +1,13 @@
-# Warmup-2: Exercise 1: make_ends
+# List-1: make_ends
 # Problem: Given an array of ints, return a new array length 2 containing the
 # first and last elements from the original array. The original array will be
 # length 1 or more.
 
 # Mistakes:
-# Improvements:
-# Use Cases:
+# Improvements: [nums[0], nums[-1]] builds the two-item list directly instead
+#               of joining two one-item lists with +.
+# Use Cases: Pulling the opening and closing values from a series, like a
+#            stock's first and last price of the day.
 
 def make_ends(nums):
     return [nums[0]] + [nums[-1]]

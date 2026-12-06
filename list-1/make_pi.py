@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: make_pi
+# List-1: make_pi
 # Problem Description: Return an int array length 3 containing the first 3
 # digits of pi, {3, 1, 4}.
 # Mistakes: None. There was no logic to get wrong here, the function just

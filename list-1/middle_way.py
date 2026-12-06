@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: middle_way
+# List-1: middle_way
 # Problem: Given 2 int arrays, a and b, each length 3, return a new array
 # length 2 containing their middle elements.
 
