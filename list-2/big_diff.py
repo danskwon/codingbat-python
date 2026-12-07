@@ -4,9 +4,12 @@
 #          built-in min(v1, v2) and max(v1, v2) functions return the smaller
 #          or larger of two values.
 
-# Mistakes:
-# Improvements:
-# Use Cases:
+# Mistakes: None; passes all cases, including a single element, all negatives,
+#           and duplicates.
+# Improvements: None needed; max() and min() on the whole list is the simplest
+#               solution, and no loop is needed.
+# Use Cases: Finding the temperature swing in a day's readings by subtracting
+#            the lowest reading from the highest.
 
 def big_diff(nums):
     return max(nums) - min(nums)
