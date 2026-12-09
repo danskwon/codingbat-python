@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: count_hi
+# CodingBat - String-2: count_hi
 # Problem: Return the number of times that the string "hi" appears anywhere
 #          in the given string.
 

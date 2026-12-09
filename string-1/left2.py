@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: left2
+# CodingBat - String-1: left2
 # Problem Description: Given a string, return a "rotated left 2" version where
 # the first 2 chars are moved to the end. The string length will be at least 2.
 # Mistakes: None. The solution is correct.

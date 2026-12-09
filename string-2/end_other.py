@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: end_other
+# CodingBat - String-2: end_other
 # Problem: Given two strings, return True if either of the strings appears at
 #          the very end of the other string, ignoring upper/lower case
 #          differences (in other words, the computation should not be "case

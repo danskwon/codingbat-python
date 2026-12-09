@@ -1,4 +1,4 @@
-# List-1: has23
+# CodingBat - List-1: has23
 # Problem: Given an int array length 2, return True if it contains a 2 or a 3.
 
 # Mistakes: Checked nums[0] and nums[1] explicitly, which only works for a

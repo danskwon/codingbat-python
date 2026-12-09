@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: string_bits
+# CodingBat - Warmup-2: string_bits
 # Problem Description: Given a string, return a new string made of every other char starting with the first, so "Hello" yields "Hlo".
 # Solved?
 # Mistakes: use a for loop and range function. range() stops one before the number you give it. e.g. range(4) gives 0, 1, 2, 3

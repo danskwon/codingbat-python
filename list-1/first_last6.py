@@ -1,4 +1,4 @@
-# List-1: first_last6
+# CodingBat - List-1: first_last6
 # Problem Description: Given an array of ints, return True if 6 appears as
 # either the first or last element in the array. The array will be length 1 or more.
 # Mistakes: None. The solution is correct.

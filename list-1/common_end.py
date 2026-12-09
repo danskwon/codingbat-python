@@ -1,4 +1,4 @@
-# List-1: common_end
+# CodingBat - List-1: common_end
 # Problem Description: Given 2 arrays of ints, a and b, return True if they
 # have the same first element or they have the same last element. Both arrays
 # will be length 1 or more.

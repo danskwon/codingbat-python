@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: make_out_word
+# CodingBat - String-1: make_out_word
 # Problem Description: Given an "out" string length 4, such as "<<>>", and a word, return a new string where the word is in the middle of the out string, e.g. "<<word>>".
 # Solved?
 # Mistakes:

@@ -1,4 +1,4 @@
-# List-1: reverse3
+# CodingBat - List-1: reverse3
 # Problem: Given an array of ints length 3, return a new array with the
 # elements reversed.
 

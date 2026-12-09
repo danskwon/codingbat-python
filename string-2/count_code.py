@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: count_code
+# CodingBat - String-2: count_code
 # Problem: Return the number of times that the string "code" appears anywhere
 #          in the given string, except we'll accept any letter for the 'd', so
 #          "cope" and "cooe" count.

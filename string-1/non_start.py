@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: non_start
+# CodingBat - String-1: non_start
 # Problem Description: Given 2 strings, return their concatenation, except
 # omit the first char of each. The strings will be at least length 1.
 # Mistakes: None. The solution is correct.

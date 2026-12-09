@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: hello_name
+# CodingBat - String-1: hello_name
 # Problem Description: Given a string name, e.g. "Bob", return a greeting of the form "Hello Bob!".
 # Solved?
 # Mistakes: print vs return. the function needs to return the string, not print it.

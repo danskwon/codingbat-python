@@ -1,4 +1,4 @@
-# Logic-1: Exercise 3: squirrel_play
+# CodingBat - Logic-1: squirrel_play
 
 def squirrel_play(temp, is_summer):
   if is_summer:

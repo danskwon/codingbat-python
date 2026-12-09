@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: array_count9
+# CodingBat - Warmup-2: array_count9
 # Problem Description: Given an array of ints, return the number of 9's in the array.
 # Solved? Yes with help from Claude
 # Mistakes: mixed two loops styles together. for num in nums → use num directly and for i in range(len(nums)) → use nums[i]

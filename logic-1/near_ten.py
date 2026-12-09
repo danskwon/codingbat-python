@@ -1,4 +1,4 @@
-# Logic-1: Exercise 1: near_ten
+# CodingBat - Logic-1: near_ten
 # Given a non-negative number "num", return True if num is within 2 of a multiple of 10. Note: (a % b) is the remainder of dividing a by b, so (7 % 5) is 2.
 # Solved. Mistakes: Read the problm incorrectly and gave the wrong solution.
 # Improvements: slow down on the wording

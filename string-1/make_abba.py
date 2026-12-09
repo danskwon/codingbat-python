@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: make_abba
+# CodingBat - String-1: make_abba
 # Problem Description: Given two strings, a and b, return the result of putting them together in the order abba, e.g. "Hi" and "Bye" returns "HiByeByeHi".
 # Solved? Yes
 # Mistakes: none

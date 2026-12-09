@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: without_end
+# CodingBat - String-1: without_end
 # Problem Description: Given a string, return a version without the first and last char, so "Hello" yields "ell". The string length will be at least 2.
 # Solved? Yes
 # Mistakes: None. The solution is correct.

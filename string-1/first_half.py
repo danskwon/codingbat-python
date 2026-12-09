@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: first_half
+# CodingBat - String-1: first_half
 # Problem Description: Given a string of even length, return the first half. So the string "WooHoo" yields "Woo".
 # Solved?
 # Mistakes: Used / for the midpoint. In Python 3, / always returns a float (6 / 2 = 3.0), and slice indices must be integers, so it raises a TypeError.
