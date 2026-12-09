@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: string_times
+# CodingBat - Warmup-2: string_times
 # Given a string and a non-negative int n, return a larger string that is n copies of the original string.
 # Solved? Yes
 # Mistakes: No

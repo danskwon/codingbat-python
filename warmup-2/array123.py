@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: array123
+# CodingBat - Warmup-2: array123
 # Problem Description: Given an array of ints, return True if the sequence of numbers 1, 2, 3 appears in the array somewhere.
 # Solved?
 # Mistakes: With lists, in checks whether something is one of the items. "return [1, 2, 3] in nums" asks "is the list [1, 2, 3] one of the items in nums?" The items are all numbers, so the answer is always False.

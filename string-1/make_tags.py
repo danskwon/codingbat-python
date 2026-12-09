@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: make_tags
+# CodingBat - String-1: make_tags
 # Problem Description: The web is built with HTML strings like "<i>Yay</i>" which draws Yay as italic text. In this example, the "i" tag makes <i> and </i> which surround the word "Yay". Given tag and word strings, create the HTML string with tags around the word, e.g. "<i>Yay</i>".
 # Solved? Yes
 # Mistakes: none

@@ -1,4 +1,4 @@
-# List-1: rotate_left3
+# CodingBat - List-1: rotate_left3
 # Problem Description: Given an array of ints length 3, return an array with
 # the elements "rotated left" so {1, 2, 3} yields {2, 3, 1}.
 # Mistakes: Used nums[0] (a single item) instead of nums[:1] (a one-item list),

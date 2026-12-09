@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: cat_dog
+# CodingBat - String-2: cat_dog
 # Problem: Return True if the string "cat" and "dog" appear the same number of
 #          times in the given string.
 

@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: array_front9
+# CodingBat - Warmup-2: array_front9
 # Problem Description: Given an array of ints, return True if one of the first 4 elements in the array is a 9. The array length may be less than 4.
 # Solved? yes with claude
 # Mistakes: 1) return inside the loop. The function ended on the first number, so it never checked the rest. [1, 9, 3] returned False. 2) Reaching for shorthand before the long version worked. You tried to fit the whole answer into one return, which is what produced mistake 1.

@@ -1,4 +1,4 @@
-# Warmup-2: Exercise 1: string_splosion
+# CodingBat - Warmup-2: string_splosion
 # Problem Description: Given a non-empty string like "Code" return a string like "CCoCodCode".
 # Solved? Used Claude
 # Mistakes: learned to use start/stop with range(start, stop) in accumulator patter

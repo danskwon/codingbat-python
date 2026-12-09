@@ -1,4 +1,4 @@
-# List-1: max_end3
+# CodingBat - List-1: max_end3
 # Problem: Given an array of ints length 3, figure out which is larger, the
 #          first or last element, and set all the other elements to be that
 #          value.
