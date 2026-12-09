@@ -25,4 +25,10 @@ if __name__ == "__main__":
     assert sum67([1, 2, 2]) == 5, "sum67([1, 2, 2]) should be 5"
     assert sum67([1, 2, 2, 6, 99, 99, 7]) == 5, "sum67([1, 2, 2, 6, 99, 99, 7]) should be 5"
     assert sum67([1, 1, 6, 7, 2]) == 4, "sum67([1, 1, 6, 7, 2]) should be 4"
+    assert sum67([6, 1, 2, 7]) == 0, "sum67([6, 1, 2, 7]) should be 0"
+    assert sum67([1, 6, 7]) == 1, "sum67([1, 6, 7]) should be 1"
+    assert sum67([6, 7, 1, 2]) == 3, "sum67([6, 7, 1, 2]) should be 3"
+    assert sum67([6, 6, 7, 7]) == 7, "sum67([6, 6, 7, 7]) should be 7"
+    assert sum67([7, 6, 1, 6, 7, 1]) == 8, "sum67([7, 6, 1, 6, 7, 1]) should be 8"
+    assert sum67([7, 7, 6, 7]) == 14, "sum67([7, 7, 6, 7]) should be 14"
     print("All tests passed")
